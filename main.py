@@ -39,7 +39,7 @@ app.add_middleware(
 
     # Allow all frontend origins
     # (good for development)
-    allow_origins=["*"],
+    allow_origins=["https://email-agent-frontend-olive.vercel.app"],
 
     # Allow cookies/auth headers
     allow_credentials=True,
